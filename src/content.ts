@@ -139,7 +139,7 @@ export const portfolioContent: PortfolioContent = {
         'Building a Django application with career profiles, job-ad risk screening, skills matching, and application tracking.',
       tools: 'Python · Django · PostgreSQL',
       outcome:
-        'An active MVP with a documented flow for screening adverts and matching confirmed profile skills. Applications are not submitted automatically.',
+        'An active MVP with a documented flow for screening adverts and matching confirmed profile skills.',
     },
     {
       title: 'ONA — Scene Describer',
@@ -158,15 +158,15 @@ export const portfolioContent: PortfolioContent = {
         },
       ],
       problem:
-        'People with visual impairments can benefit from accessible ways to understand their surroundings and navigate familiar tasks.',
+        'People with visual impairments can benefit from accessible ways to understand their surroundings and navigate daily.',
       work:
         'Developing an assistive web app with spoken scene assistance, text recognition, voice interaction, and navigation features.',
       tools: 'Web app · camera · voice interaction',
       outcome:
-        'A public prototype is available. Its demo notes that navigation instructions advance manually rather than tracking live position.',
+        'A public prototype is available.',
     },
     {
-      title: 'HospAIs — Hospital AI Prototype',
+      title: 'HospAIs',
       category: 'Project',
       status: 'In progress',
       focusLabel: 'Project overview',
@@ -229,24 +229,45 @@ export const portfolioContent: PortfolioContent = {
   writeups: [
     {
       title: '[Write-up title]',
-      summary: '[Add a short summary of the technical write-up.]',
-      topics: ['[Topic]', '[Key technique]'],
+      summary: 'No Write-ups yet',
+      topics: ['Topic', 'Key technique'],
     },
   ],
   certifications: [
     {
-      name: '[Certification name]',
-      provider: '[Issuing organization]',
-      status: '[In Progress or Completed]',
+      name: 'Career Essentials in Cybersecurity',
+      provider: 'Microsoft and LinkedIn',
+      status: 'Completed',
     },
+        {
+      name: 'Digital Forensics Basics',
+      provider: 'Cybrary',
+      status: 'Completed',
+    },
+    //     {
+    //   name: '[Certification name]',
+    //   provider: '[Issuing organization]',
+    //   status: '[In Progress or Completed]',
+    // },
+    //     {
+    //   name: '[Certification name]',
+    //   provider: '[Issuing organization]',
+    //   status: '[In Progress or Completed]',
+    // },
   ],
   education: [
     {
-      program: '[Degree or programme]',
-      institution: '[Institution]',
-      period: '[Dates attended]',
-      details: '[Relevant courses, focus areas, or achievements]',
+      program: 'Bsc. Computer Science',
+      institution: 'Mount Kenya University',
+      period: '11/09/2024 - 10/12/2027',
+      details: 'Relevant courses: Digital forensics, AI, Advanced Cryptography, Computer security and networking, Information Systems Audit',
     },
+    //  {
+    //   program: '[Degree or programme]',
+    //   institution: '[Institution]',
+    //   period: '[Dates attended]',
+    //   details: '[Relevant courses, focus areas, or achievements]',
+    // },
   ],
   contactLinks: [
     { label: 'Email', value: 'yvonnemoseti71@gmail.com' },
