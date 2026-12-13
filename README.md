@@ -1,81 +1,43 @@
-# React + TypeScript + Vite
+# Yvonne Moseti — Portfolio
 
-## Updating portfolio details
+Personal portfolio highlighting my work in penetration testing, web security, and AI security.
 
-Edit [`src/content.ts`](./src/content.ts) to update the text and details shown on the site. It contains your name, positioning statement, role titles, skills, project write-ups and artifact links, education, certifications, contact links, and the visible last-updated date. Write-ups, background, and CV sections remain visible while their content is being prepared.
+- **Live website:** [yvonne-moseti-portfolio.vercel.app](https://yvonne-moseti-portfolio.vercel.app)
+- **Source code:** [github.com/Moseti-suddo/yvonne-moseti-portfolio](https://github.com/Moseti-suddo/yvonne-moseti-portfolio)
 
-To enable the CV download, add the PDF to `public/` and update the `cv` settings in `src/content.ts`. Contact email addresses and full `https://` profile URLs become hyperlinks automatically; add an explicit `href` to override the generated link. Update `lastUpdated` when you make a new portfolio update.
+## Built with
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+- React
+- TypeScript
+- Vite
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Requires Node.js and npm.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm ci
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Create a production build with:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm run build
 ```
+
+The generated site is in `dist/`. Run the linter with `npm run lint`.
+
+## Update portfolio content
+
+Edit [`src/content.ts`](./src/content.ts) to update the introduction, positioning statement, skills, projects, artifact links, education, certifications, contact links, and last-updated date.
+
+To enable the CV download, place the PDF in `public/` and update the `cv` settings in `src/content.ts`. Replace the remaining bracketed placeholder text with your details before submitting.
+
+## Contact form
+
+The contact form requires the `VITE_WEB3FORMS_ACCESS_KEY` environment variable. Set it in a local `.env.local` file for development and in the Vercel project settings for deployment. Do not commit `.env.local` or put the key in this README.
+
+## Deploy with Vercel
+
+Import this repository into Vercel with the Vite preset. Use `npm run build` as the build command and `dist` as the output directory. Vercel provides the deployed site over HTTPS.
